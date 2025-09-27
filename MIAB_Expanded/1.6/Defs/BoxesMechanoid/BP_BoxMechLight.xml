@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+    <ThingDef ParentName="StatisBoxBase">
+        <defName>StasisBox_EmptyMechLight</defName>
+        <label>light flatpack package</label>
+        <description>An empty light mechanoid crate ready for easy storage or trade across the planet. A good way to spare your mechinator's bandwidth without dismantling your mechanoids, or leaving them sitting around cluttering up the place.</description>
+        <graphicData>
+          <texPath>StasisBox/MechanoidBoxes/LightMechanoidBoxes/Empty</texPath>
+          <graphicClass>Graphic_StackCount</graphicClass>
+          <drawSize>(1.5,1.5)</drawSize>
+        </graphicData>
+        <statBases>
+            <MarketValue>450</MarketValue>
+        </statBases>
+        <costList>
+            <Chemfuel>10</Chemfuel>
+            <Steel>20</Steel>
+        </costList>
+        <recipeMaker>
+            <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+            <workSkill>Crafting</workSkill>
+            <recipeUsers>
+              <li>StasisBox_PackingBench</li>
+            </recipeUsers>
+            <researchPrerequisite>Machining</researchPrerequisite>
+            <workAmount>300</workAmount>
+            <effectWorking>Smith</effectWorking>
+            <soundWorking>Recipe_Smith</soundWorking>
+        </recipeMaker>
+        <comps>
+            <li Class="StasisBox.CompProperties_BoxPawns">
+                <targetingParams>
+                    <canTargetHumans>false</canTargetHumans>
+                    <canTargetMechs>true</canTargetMechs>
+                    <canTargetAnimals>false</canTargetAnimals>
+                    <canTargetBuildings>false</canTargetBuildings>
+                    <canTargetSubhumans>false</canTargetSubhumans>
+                    <canTargetBloodfeeders>false</canTargetBloodfeeders>
+                </targetingParams>
+                <filledBoxMapping>
+                    <!-- AM_Mech_Artilleron -->
+                    <li>
+                        <key>
+                            <pawnKindDef>AM_Mech_Artilleron</pawnKindDef>
+                            <genderOfPawn>None</genderOfPawn>
+                        </key>
+                        <value>StasisBox_AM_Mech_Artilleron</value>
+                    </li>
+                    <!-- AM_Mech_Bellicor -->
+                    <li>
+                        <key>
+                            <pawnKindDef>AM_Mech_Bellicor</pawnKindDef>
+                            <genderOfPawn>None</genderOfPawn>
+                        </key>
+                        <value>StasisBox_AM_Mech_Bellicor</value>
+                    </li>
+                    <!-- AM_Daggersnout -->
+                    <li>
+                        <key>
+                            <pawnKindDef>AM_Daggersnout</pawnKindDef>
+                            <genderOfPawn>None</genderOfPawn>
+                        </key>
+                        <value>StasisBox_AM_Daggersnout</value>
+                    </li>
+                    <!-- AM_Mech_MasterChef -->
+                    <li>
+                        <key>
+                            <pawnKindDef>AM_Mech_MasterChef</pawnKindDef>
+                            <genderOfPawn>None</genderOfPawn>
+                        </key>
+                        <value>StasisBox_AM_Mech_MasterChef</value>
+                    </li>
+                    <!-- AM_Mech_TurboCleaner -->
+                    <li>
+                        <key>
+                            <pawnKindDef>AM_Mech_TurboCleanerMech_Constructoid</pawnKindDef>
+                            <genderOfPawn>None</genderOfPawn>
+                        </key>
+                        <value>StasisBox_AM_Mech_TurboCleaner</value>
+                    </li>
+        </comps>
+    </ThingDef>
+
+</Defs>

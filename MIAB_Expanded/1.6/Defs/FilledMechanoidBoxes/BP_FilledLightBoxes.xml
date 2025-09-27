@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+    <ThingDef ParentName="FilledLightMechCategory">
+        <defName>StasisBox_AM_Mech_Bellicor</defName>
+        <label>light stasis box (Bellicor)</label>
+        <statBases>
+            <MarketValue>800</MarketValue>
+        </statBases>
+        <comps>
+            <li Class="StasisBox.CompProperties_BoxPawns">
+                <emptyBox>StasisBox_EmptyMechLight</emptyBox>
+                <openable>true</openable>
+                <pawnKindToSpawnWhenOpened>AM_Mech_Bellicor</pawnKindToSpawnWhenOpened>
+                <genderOfPawn>None</genderOfPawn>
+            </li>
+        </comps>
+    </ThingDef>
+
+        <ThingDef ParentName="FilledLightMechCategory">
+        <defName>StasisBox_AM_Mech_Artilleron</defName>
+        <label>light stasis box (Artilleron)</label>
+        <statBases>
+            <MarketValue>800</MarketValue>
+        </statBases>
+        <comps>
+            <li Class="StasisBox.CompProperties_BoxPawns">
+                <emptyBox>StasisBox_EmptyMechLight</emptyBox>
+                <openable>true</openable>
+                <pawnKindToSpawnWhenOpened>AM_Mech_Artilleron</pawnKindToSpawnWhenOpened>
+                <genderOfPawn>None</genderOfPawn>
+            </li>
+        </comps>
+    </ThingDef>
+  </ThingDef>
+
+        <ThingDef ParentName="FilledLightMechCategory">
+        <defName>StasisBox_AM_Daggersnout</defName>
+        <label>light stasis box (Daggersnout)</label>
+        <statBases>
+            <MarketValue>800</MarketValue>
+        </statBases>
+        <comps>
+            <li Class="StasisBox.CompProperties_BoxPawns">
+                <emptyBox>StasisBox_EmptyMechLight</emptyBox>
+                <openable>true</openable>
+                <pawnKindToSpawnWhenOpened>AM_Daggersnout</pawnKindToSpawnWhenOpened>
+                <genderOfPawn>None</genderOfPawn>
+            </li>
+        </comps>
+    </ThingDef>
+
+  </ThingDef>
+
+        <ThingDef ParentName="FilledLightMechCategory">
+        <defName>StasisBox_AM_Mech_MasterChef</defName>
+        <label>light stasis box (Culinarius)</label>
+        <statBases>
+            <MarketValue>800</MarketValue>
+        </statBases>
+        <comps>
+            <li Class="StasisBox.CompProperties_BoxPawns">
+                <emptyBox>StasisBox_EmptyMechLight</emptyBox>
+                <openable>true</openable>
+                <pawnKindToSpawnWhenOpened>AM_Mech_MasterChef</pawnKindToSpawnWhenOpened>
+                <genderOfPawn>None</genderOfPawn>
+            </li>
+        </comps>
+    </ThingDef>
+
+  </ThingDef>
+
+        <ThingDef ParentName="FilledLightMechCategory">
+        <defName>StasisBox_AM_Mech_TurboCleaner</defName>
+        <label>light stasis box (Turbo Cleaner)</label>
+        <statBases>
+            <MarketValue>800</MarketValue>
+        </statBases>
+        <comps>
+            <li Class="StasisBox.CompProperties_BoxPawns">
+                <emptyBox>StasisBox_EmptyMechLight</emptyBox>
+                <openable>true</openable>
+                <pawnKindToSpawnWhenOpened>AM_Mech_TurboCleaner</pawnKindToSpawnWhenOpened>
+                <genderOfPawn>None</genderOfPawn>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>

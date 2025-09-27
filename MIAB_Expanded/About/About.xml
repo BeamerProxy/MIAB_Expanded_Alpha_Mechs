@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Muffalo-in-a-Box Expanded Alpha Mechs</name>
+
+	<author>Beamerproxy</author>
+
+	<packageId>beamerproxy.muffaloinaboxexpandedam</packageId> <!-- a unique identifier for the mod. Special characters are not allowed, at least one dot is required. This is what gets saved in a player's mod list, and having two identical IDs leads to the mod manager becoming incapable of loading the correct mod. The game internally stores these IDs using lower case characters only -->
+
+	<description>Want to trade or store even more mechanoids from the Alpha Mechs mod? This is the addon for you!</description>
+
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+
+
+	<modDependenciesByVersion>
+		<v1.6>
+			<li>
+				<packageId>tiredguy.muffaloinabox</packageId>
+				<displayName>Muffalo-in-a-Box</displayName>
+				<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3393699499</steamWorkshopUrl>
+			</li>
+			<li>
+				<packageId>sarg.alphamechs</packageId>
+				<displayName>Alpha Mechs</displayName>
+				<steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2973169158</steamWorkshopUrl>
+			</li>
+		</v1.6>
+	</modDependenciesByVersion>
+
+	<loadAfter>
+  		<li>tiredguy.muffaloinabox</li>
+		<li>sarg.alphamechs</li>
+	</loadAfter>
+
+	<!-- More information is available here: https://rimworldwiki.com/wiki/Modding_Tutorials/About.xml -->
+</ModMetaData>
